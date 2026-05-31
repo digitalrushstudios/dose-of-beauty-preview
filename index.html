@@ -1,0 +1,1009 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dose of Beauty Med Spa — Las Vegas's premier luxury medical spa. Advanced facial treatments, laser therapies, body sculpting, permanent makeup, and private suite rentals. Book your consultation today.">
+  <title>Dose of Beauty Med Spa | Luxury Aesthetic Treatments in Las Vegas</title>
+  <link rel="icon" href="assets/branding/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;0,6..96,700;1,6..96,400;1,6..96,500;1,6..96,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- SCROLL PROGRESS -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="header" id="header">
+    <div class="header__container">
+      <a href="#hero" class="header__logo" aria-label="Dose of Beauty Med Spa">
+        <img src="assets/logo/Doseofbeauty-logo.jpeg" alt="Dose of Beauty" class="header__logo-img" id="headerLogoImg"
+          onerror="this.style.display='none'; document.getElementById('headerLogoText').style.display='flex'">
+        <div class="header__logo-text" id="headerLogoText">
+          <span class="header__logo-name">Dose of Beauty</span>
+          <span class="header__logo-sub">Med Spa</span>
+        </div>
+      </a>
+
+      <nav class="header__nav" id="mainNav" aria-label="Main navigation">
+        <ul class="header__nav-list">
+          <li><a href="#hero" class="header__nav-link">Home</a></li>
+          <li><a href="#services" class="header__nav-link">Services</a></li>
+          <li><a href="#results" class="header__nav-link">Results</a></li>
+          <li><a href="#about" class="header__nav-link">About</a></li>
+          <li><a href="#suite-rentals" class="header__nav-link">Suite Rentals</a></li>
+          <li><a href="#specials" class="header__nav-link">Specials</a></li>
+          <li><a href="#contact" class="header__nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="#contact" class="btn btn--gold header__cta">Book Consultation</a>
+
+      <button class="header__toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- MOBILE NAV OVERLAY -->
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <button class="mobile-nav__close" id="menuClose" aria-label="Close menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+        <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+    </button>
+    <ul class="mobile-nav__list">
+      <li><a href="#hero" class="mobile-nav__link">Home</a></li>
+      <li><a href="#services" class="mobile-nav__link">Services</a></li>
+      <li><a href="#results" class="mobile-nav__link">Results</a></li>
+      <li><a href="#about" class="mobile-nav__link">About</a></li>
+      <li><a href="#suite-rentals" class="mobile-nav__link">Suite Rentals</a></li>
+      <li><a href="#specials" class="mobile-nav__link">Specials</a></li>
+      <li><a href="#contact" class="mobile-nav__link">Contact</a></li>
+    </ul>
+    <a href="#contact" class="btn btn--gold mobile-nav__cta">Book Consultation</a>
+  </div>
+  <div class="mobile-nav__overlay" id="navOverlay"></div>
+
+  <main>
+
+    <!-- ==================== HERO ==================== -->
+    <section class="hero" id="hero">
+      <div class="hero__bg">
+        <img src="assets/hero/hero-main.jpg" alt="" class="hero__bg-img"
+          onerror="this.remove()">
+        <div class="hero__bg-overlay"></div>
+      </div>
+
+      <div class="hero__container">
+        <div class="hero__content">
+          <div class="hero__eyebrow reveal">
+            <span class="hero__eyebrow-line"></span>
+            <span>Las Vegas Premier Med Spa</span>
+            <span class="hero__eyebrow-line"></span>
+          </div>
+          <h1 class="hero__title reveal">
+            Luxury Aesthetic<br>
+            <em>Treatments Designed</em><br>
+            Around You
+          </h1>
+          <p class="hero__sub reveal">
+            Advanced beauty treatments crafted around your unique skin goals.
+            Experience the difference of personalized, results-driven care
+            in a truly luxurious Las Vegas environment.
+          </p>
+          <div class="hero__actions reveal">
+            <a href="#contact" class="btn btn--gold btn--lg">Book Consultation</a>
+            <a href="#services" class="btn btn--ghost btn--lg">Explore Services</a>
+          </div>
+          <div class="hero__trust reveal">
+            <div class="hero__trust-item">
+              <span class="hero__trust-stars">★★★★★</span>
+              <span>5-Star Rated</span>
+            </div>
+            <span class="hero__trust-sep"></span>
+            <div class="hero__trust-item">
+              <span class="hero__trust-mark">✦</span>
+              <span>Licensed Professionals</span>
+            </div>
+            <span class="hero__trust-sep"></span>
+            <div class="hero__trust-item">
+              <span class="hero__trust-mark">◈</span>
+              <span>Las Vegas, NV</span>
+            </div>
+            <span class="hero__trust-sep"></span>
+            <div class="hero__trust-item">
+              <span class="hero__trust-mark">✦</span>
+              <span>Luxury Experience</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="hero__img-frame">
+            <img src="assets/hero/hero-main.jpg" alt="Luxury treatment at Dose of Beauty Med Spa" class="hero__img"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+            <div class="img-placeholder">
+              <div class="img-placeholder__inner">
+                <svg class="img-placeholder__icon" viewBox="0 0 64 64" fill="none">
+                  <path d="M32 12C22 12 14 20 14 30C14 40 22 48 32 48C42 48 50 40 50 30C50 20 42 12 32 12Z" stroke="currentColor" stroke-width="1.5" opacity="0.4"/>
+                  <path d="M10 52C10 44 20 38 32 38C44 38 54 44 54 52" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.4"/>
+                </svg>
+                <span class="img-placeholder__hint">Hero image</span>
+              </div>
+            </div>
+            <div class="hero__img-corner hero__img-corner--tl"></div>
+            <div class="hero__img-corner hero__img-corner--br"></div>
+          </div>
+
+          <div class="hero__float hero__float--top reveal-delay-1">
+            <div class="hero__float-icon">✦</div>
+            <div>
+              <strong>Advanced Technology</strong>
+              <span>Cutting-edge treatments</span>
+            </div>
+          </div>
+
+          <div class="hero__float hero__float--bottom reveal-delay-2">
+            <div class="hero__float-icon">★</div>
+            <div>
+              <strong>5-Star Rated</strong>
+              <span>Verified on Yelp</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__scroll">
+        <span>Scroll to Explore</span>
+        <div class="hero__scroll-track"><div class="hero__scroll-dot"></div></div>
+      </div>
+    </section>
+
+    <!-- ==================== TRUST BAR ==================== -->
+    <div class="trust-bar">
+      <div class="trust-bar__ticker">
+        <div class="trust-bar__track">
+          <span class="trust-bar__item"><span class="trust-bar__gem">✦</span>Licensed Professionals</span>
+          <span class="trust-bar__item"><span class="trust-bar__gem">✦</span>Luxury Experience</span>
+          <span class="trust-bar__item"><span class="trust-bar__gem">✦</span>5-Star Rated</span>
+          <span class="trust-bar__item"><span class="trust-bar__gem">✦</span>Customized Treatment Plans</span>
+          <span class="trust-bar__item"><span class="trust-bar__gem">✦</span>Advanced Technology</span>
+          <span class="trust-bar__item"><span class="trust-bar__gem">✦</span>Las Vegas, Nevada</span>
+          <span class="trust-bar__item"><span class="trust-bar__gem">✦</span>Proven Results</span>
+          <span class="trust-bar__item"><span class="trust-bar__gem">✦</span>Luxury Beauty Suites</span>
+          <span class="trust-bar__item"><span class="trust-bar__gem">✦</span>Hablamos Español</span>
+          <!-- Duplicate for seamless loop -->
+          <span class="trust-bar__item"><span class="trust-bar__gem">✦</span>Licensed Professionals</span>
+          <span class="trust-bar__item"><span class="trust-bar__gem">✦</span>Luxury Experience</span>
+          <span class="trust-bar__item"><span class="trust-bar__gem">✦</span>5-Star Rated</span>
+          <span class="trust-bar__item"><span class="trust-bar__gem">✦</span>Customized Treatment Plans</span>
+          <span class="trust-bar__item"><span class="trust-bar__gem">✦</span>Advanced Technology</span>
+          <span class="trust-bar__item"><span class="trust-bar__gem">✦</span>Las Vegas, Nevada</span>
+          <span class="trust-bar__item"><span class="trust-bar__gem">✦</span>Proven Results</span>
+          <span class="trust-bar__item"><span class="trust-bar__gem">✦</span>Luxury Beauty Suites</span>
+          <span class="trust-bar__item"><span class="trust-bar__gem">✦</span>Hablamos Español</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== SERVICES ==================== -->
+    <section class="section section--ivory" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Our Treatments</span>
+          <h2 class="section-title">Luxury Services <em>Crafted</em> for Results</h2>
+          <p class="section-sub">From advanced facials to transformative body sculpting, every treatment at Dose of Beauty is designed to deliver exceptional, lasting results tailored to you.</p>
+        </div>
+
+        <div class="services-grid">
+
+          <div class="service-card service-card--signature reveal">
+            <div class="service-card__badge">Most Requested</div>
+            <div class="service-card__header">
+              <div class="service-card__icon">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <circle cx="24" cy="24" r="16" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M24 12C18 12 14 17 14 24C14 31 18 36 24 36" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                  <path d="M24 12C30 12 34 17 34 24C34 31 30 36 24 36" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                  <path d="M14 24H34" stroke="currentColor" stroke-width="1" stroke-linecap="round" opacity="0.5"/>
+                </svg>
+              </div>
+              <h3 class="service-card__title">Facial Treatments</h3>
+            </div>
+            <p class="service-card__desc">HydraFacials, custom facials, and advanced chemical peels tailored to your unique skin type and transformation goals — the foundation of everything we do.</p>
+            <ul class="service-card__list">
+              <li>HydraFacial Deluxe</li>
+              <li>Custom Facial</li>
+              <li>Chemical Peels</li>
+              <li>LED Light Therapy</li>
+            </ul>
+            <a href="#contact" class="service-card__cta">Book Treatment <span>→</span></a>
+          </div>
+
+          <div class="service-card reveal">
+            <div class="service-card__header">
+              <div class="service-card__icon">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <circle cx="24" cy="24" r="7" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M24 8V14M24 34V40M8 24H14M34 24H40" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                  <path d="M13 13L17.5 17.5M30.5 30.5L35 35M35 13L30.5 17.5M17.5 30.5L13 35" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <h3 class="service-card__title">Laser Treatments</h3>
+            </div>
+            <p class="service-card__desc">State-of-the-art laser technology for hair removal, skin resurfacing, pigmentation correction, and comprehensive skin rejuvenation.</p>
+            <ul class="service-card__list">
+              <li>Laser Hair Removal</li>
+              <li>Skin Resurfacing</li>
+              <li>IPL Photofacial</li>
+              <li>Pigmentation Removal</li>
+            </ul>
+            <a href="#contact" class="service-card__cta">Book Treatment <span>→</span></a>
+          </div>
+
+          <div class="service-card reveal">
+            <div class="service-card__header">
+              <div class="service-card__icon">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <path d="M10 30C10 30 12 36 24 36C36 36 38 30 38 30" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                  <path d="M12 20C12 20 16 14 24 14C32 14 36 20 36 20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                  <ellipse cx="24" cy="24" rx="14" ry="10" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+              </div>
+              <h3 class="service-card__title">Body Sculpting</h3>
+            </div>
+            <p class="service-card__desc">Non-invasive body contouring and fat reduction treatments that sculpt and define your figure without surgery or recovery time.</p>
+            <ul class="service-card__list">
+              <li>RF Body Contouring</li>
+              <li>Ultrasound Cavitation</li>
+              <li>Body Wraps</li>
+              <li>Inch Loss Treatments</li>
+            </ul>
+            <a href="#contact" class="service-card__cta">Book Treatment <span>→</span></a>
+          </div>
+
+          <div class="service-card reveal">
+            <div class="service-card__header">
+              <div class="service-card__icon">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <path d="M24 8C15.163 8 8 15.163 8 24C8 32.837 15.163 40 24 40C32.837 40 40 32.837 40 24" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                  <circle cx="24" cy="24" r="6" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M36 8L40 12M40 8L36 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <h3 class="service-card__title">Skin Tightening</h3>
+            </div>
+            <p class="service-card__desc">Advanced radiofrequency and ultrasound treatments that restore firmness, reduce sagging, and stimulate your body's natural collagen production.</p>
+            <ul class="service-card__list">
+              <li>RF Skin Tightening</li>
+              <li>Microneedling</li>
+              <li>Collagen Induction</li>
+              <li>Neck & Jowl Lifting</li>
+            </ul>
+            <a href="#contact" class="service-card__cta">Book Treatment <span>→</span></a>
+          </div>
+
+          <div class="service-card reveal">
+            <div class="service-card__header">
+              <div class="service-card__icon">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <path d="M24 10C20 10 16 13 16 18C16 23 20 25 24 27C28 25 32 23 32 18C32 13 28 10 24 10Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                  <path d="M20 27C20 27 18 32 18 38" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                  <path d="M28 27C28 27 30 32 30 38" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                  <path d="M15 38H33" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <h3 class="service-card__title">Permanent Makeup</h3>
+            </div>
+            <p class="service-card__desc">Wake up flawless every day with expert permanent makeup. Natural, long-lasting results that enhance your features beautifully.</p>
+            <ul class="service-card__list">
+              <li>Microblading</li>
+              <li>Ombre Powder Brows</li>
+              <li>Lip Blush</li>
+              <li>Lash Line Enhancement</li>
+            </ul>
+            <a href="#contact" class="service-card__cta">Book Treatment <span>→</span></a>
+          </div>
+
+          <div class="service-card reveal">
+            <div class="service-card__header">
+              <div class="service-card__icon">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <path d="M8 20C8 20 16 26 24 26C32 26 40 20 40 20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                  <path d="M14 15C14 15 18 20 24 20C30 20 34 15 34 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                  <path d="M24 26V38" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <h3 class="service-card__title">Lash Services</h3>
+            </div>
+            <p class="service-card__desc">Stunning lash extensions, lifts, and tints that enhance your natural beauty and frame your eyes with perfectly customized volume and length.</p>
+            <ul class="service-card__list">
+              <li>Classic Lash Extensions</li>
+              <li>Volume & Hybrid Lashes</li>
+              <li>Lash Lift & Tint</li>
+              <li>Lash Fills</li>
+            </ul>
+            <a href="#contact" class="service-card__cta">Book Treatment <span>→</span></a>
+          </div>
+
+          <div class="service-card reveal">
+            <div class="service-card__header">
+              <div class="service-card__icon">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <rect x="12" y="8" width="24" height="32" rx="4" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M17 18H31M17 24H27" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                  <circle cx="32" cy="34" r="5" fill="rgba(201,169,110,0.2)" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M30 34L31.5 35.5L34.5 32.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <h3 class="service-card__title">Medical Aesthetics</h3>
+            </div>
+            <p class="service-card__desc">Medical-grade aesthetic treatments administered by licensed professionals, including advanced analysis, medical peels, and targeted skin therapies.</p>
+            <ul class="service-card__list">
+              <li>Medical-Grade Peels</li>
+              <li>Advanced Skin Analysis</li>
+              <li>Targeted Skin Therapies</li>
+              <li>Comprehensive Consultations</li>
+            </ul>
+            <a href="#contact" class="service-card__cta">Book Treatment <span>→</span></a>
+          </div>
+
+          <div class="service-card service-card--feature reveal">
+            <div class="service-card__badge">Available Now</div>
+            <div class="service-card__header">
+              <div class="service-card__icon">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <rect x="6" y="6" width="36" height="36" rx="6" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M6 18H42M18 18V42" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+              </div>
+              <h3 class="service-card__title">Suite Rentals</h3>
+            </div>
+            <p class="service-card__desc">Premium private suites in the heart of Las Vegas. For beauty professionals who want a luxury space that matches their standards.</p>
+            <ul class="service-card__list">
+              <li>Private Treatment Suites</li>
+              <li>Flexible Lease Terms</li>
+              <li>Prime Las Vegas Location</li>
+              <li>Professional Community</li>
+            </ul>
+            <a href="#suite-rentals" class="service-card__cta">Learn More <span>→</span></a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== RESULTS ==================== -->
+    <section class="section section--dark" id="results">
+      <div class="container">
+        <div class="section-header section-header--light reveal">
+          <span class="section-label section-label--gold">Client Transformations</span>
+          <h2 class="section-title section-title--light">Real Results, <em>Real Confidence</em></h2>
+          <p class="section-sub section-sub--light">Every transformation at Dose of Beauty is unique, personal, and real. These results represent the exceptional, individualized care you can expect.</p>
+        </div>
+
+        <!-- Before/After Slider -->
+        <div class="ba-wrap reveal">
+          <div class="ba-slider" id="baSlider">
+            <div class="ba-slider__before" id="baBeforePane">
+              <img src="assets/gallery/client-results-02.jpg" alt="Before treatment" class="ba-img"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+              <div class="ba-placeholder ba-placeholder--before">
+                <span class="ba-placeholder__label">Before</span>
+              </div>
+              <span class="ba-badge ba-badge--before">Before</span>
+            </div>
+            <div class="ba-slider__after">
+              <img src="assets/gallery/client-results-01.jpg" alt="After treatment" class="ba-img"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+              <div class="ba-placeholder ba-placeholder--after">
+                <span class="ba-placeholder__label">After</span>
+              </div>
+              <span class="ba-badge ba-badge--after">After</span>
+            </div>
+            <div class="ba-handle" id="baHandle">
+              <div class="ba-handle__line"></div>
+              <div class="ba-handle__btn">
+                <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+                  <path d="M8 5L3 11L8 17M14 5L19 11L14 17" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+          <p class="ba-caption">Drag the handle to compare before & after results</p>
+        </div>
+
+        <!-- Gallery Row -->
+        <div class="results-gallery reveal">
+          <div class="results-gallery__item">
+            <div class="results-gallery__img-wrap">
+              <img src="assets/gallery/treatment-room-01.jpg" alt="Luxury treatment room at Dose of Beauty" class="results-gallery__img"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+              <div class="gallery-ph"><span class="gallery-ph__service">Treatment Room</span></div>
+            </div>
+            <div class="results-gallery__info">
+              <h4>Signature Facial Suite</h4>
+              <p>Private, luxurious treatment rooms</p>
+            </div>
+          </div>
+          <div class="results-gallery__item">
+            <div class="results-gallery__img-wrap">
+              <img src="assets/gallery/treatment-room-02.jpg" alt="Professional spa treatment at Dose of Beauty" class="results-gallery__img"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+              <div class="gallery-ph"><span class="gallery-ph__service">Skin Treatment</span></div>
+            </div>
+            <div class="results-gallery__info">
+              <h4>Advanced Skin Treatments</h4>
+              <p>Medical-grade aesthetics</p>
+            </div>
+          </div>
+          <div class="results-gallery__item">
+            <div class="results-gallery__img-wrap">
+              <img src="assets/gallery/treatment-room-03.jpg" alt="Permanent makeup result at Dose of Beauty" class="results-gallery__img"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+              <div class="gallery-ph"><span class="gallery-ph__service">Ombre Brows</span></div>
+            </div>
+            <div class="results-gallery__info">
+              <h4>Ombre Powder Brows</h4>
+              <p>Healed result at 6 weeks</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trust Badges -->
+        <div class="trust-badges-row reveal">
+          <div class="tbadge">
+            <div class="tbadge__icon">★★★★★</div>
+            <span class="tbadge__label">5-Star Rated</span>
+          </div>
+          <div class="tbadge__divider"></div>
+          <div class="tbadge">
+            <div class="tbadge__icon">◈</div>
+            <span class="tbadge__label">Las Vegas Med Spa</span>
+          </div>
+          <div class="tbadge__divider"></div>
+          <div class="tbadge">
+            <div class="tbadge__icon">✦</div>
+            <span class="tbadge__label">Luxury Beauty Suites</span>
+          </div>
+          <div class="tbadge__divider"></div>
+          <div class="tbadge">
+            <div class="tbadge__icon">❋</div>
+            <span class="tbadge__label">Hablamos Español</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== WHY CHOOSE US ==================== -->
+    <section class="section section--ivory" id="why-choose">
+      <div class="container">
+        <div class="why-layout">
+          <div class="why-content reveal">
+            <span class="section-label">Why Dose of Beauty</span>
+            <h2 class="section-title">The Standard of<br><em>Luxury Care</em></h2>
+            <p class="section-text">We believe every person deserves to feel confident in their skin. At Dose of Beauty, we've combined advanced technology, expert practitioners, and an environment of true luxury to deliver results that genuinely exceed expectations.</p>
+            <a href="#contact" class="btn btn--gold">Schedule Your Consultation</a>
+          </div>
+          <div class="why-features reveal">
+            <div class="why-feat">
+              <div class="why-feat__icon">
+                <svg viewBox="0 0 32 32" fill="none"><path d="M16 4L19.09 12.26L28 13.27L21.5 19.64L23.18 28.52L16 24.4L8.82 28.52L10.5 19.64L4 13.27L12.91 12.26L16 4Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              </div>
+              <div class="why-feat__body">
+                <h4>Advanced Technology</h4>
+                <p>State-of-the-art equipment delivering the latest aesthetic innovations for maximum results.</p>
+              </div>
+            </div>
+            <div class="why-feat">
+              <div class="why-feat__icon">
+                <svg viewBox="0 0 32 32" fill="none"><path d="M16 4C9.373 4 4 9.373 4 16s5.373 12 12 12 12-5.373 12-12S22.627 4 16 4z" stroke="currentColor" stroke-width="1.5"/><path d="M11 16l4 4 7-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div class="why-feat__body">
+                <h4>Licensed Professionals</h4>
+                <p>Highly trained, certified practitioners with years of specialized expertise and proven results.</p>
+              </div>
+            </div>
+            <div class="why-feat">
+              <div class="why-feat__icon">
+                <svg viewBox="0 0 32 32" fill="none"><path d="M8 24V12L16 8L24 12V24L16 28L8 24Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              </div>
+              <div class="why-feat__body">
+                <h4>Customized Treatment Plans</h4>
+                <p>Every treatment is uniquely tailored to your skin type, goals, and personal lifestyle needs.</p>
+              </div>
+            </div>
+            <div class="why-feat">
+              <div class="why-feat__icon">
+                <svg viewBox="0 0 32 32" fill="none"><rect x="4" y="4" width="24" height="24" rx="4" stroke="currentColor" stroke-width="1.5"/><path d="M4 14H28M12 4V14" stroke="currentColor" stroke-width="1.5"/></svg>
+              </div>
+              <div class="why-feat__body">
+                <h4>Private Treatment Suites</h4>
+                <p>Discreet, comfortable private rooms for your ultimate relaxation and complete peace of mind.</p>
+              </div>
+            </div>
+            <div class="why-feat">
+              <div class="why-feat__icon">
+                <svg viewBox="0 0 32 32" fill="none"><path d="M16 4L4 10V22L16 28L28 22V10L16 4Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              </div>
+              <div class="why-feat__body">
+                <h4>Flexible Financing</h4>
+                <p>Beauty should never be out of reach. We offer flexible payment options to fit your budget.</p>
+              </div>
+            </div>
+            <div class="why-feat">
+              <div class="why-feat__icon">
+                <svg viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="1.5"/><path d="M16 10V17L21 20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div class="why-feat__body">
+                <h4>Results-Focused Care</h4>
+                <p>We track your progress and continually adjust treatments to ensure you achieve your goals.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SUITE RENTALS ==================== -->
+    <section class="section section--white" id="suite-rentals">
+      <div class="container">
+        <div class="suite-layout">
+          <div class="suite-visual reveal">
+            <div class="suite-img-frame">
+              <img src="assets/gallery/suite-rental-01.jpg" alt="Premium treatment suite at Dose of Beauty" class="suite-img"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+              <div class="img-placeholder">
+                <div class="img-placeholder__inner">
+                  <svg class="img-placeholder__icon" viewBox="0 0 64 64" fill="none">
+                    <rect x="8" y="8" width="48" height="48" rx="8" stroke="currentColor" stroke-width="2" opacity="0.3"/>
+                    <path d="M8 28H56M28 8V28" stroke="currentColor" stroke-width="2" opacity="0.3"/>
+                  </svg>
+                  <span class="img-placeholder__hint">Suite photo</span>
+                </div>
+              </div>
+            </div>
+            <div class="suite-include-card">
+              <h4>Every Suite Includes</h4>
+              <ul>
+                <li><span>✓</span> Private Treatment Room</li>
+                <li><span>✓</span> Professional Lighting</li>
+                <li><span>✓</span> Storage & Display Space</li>
+                <li><span>✓</span> Wi-Fi & Utilities</li>
+                <li><span>✓</span> Reception Area Access</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="suite-content reveal">
+            <span class="section-label">For Beauty Professionals</span>
+            <h2 class="section-title">Your Dream Suite<br>in <em>Las Vegas</em></h2>
+            <p class="section-text">Elevate your beauty business with a private, fully-equipped suite in one of Las Vegas's most sought-after med spa environments. Build your brand in a space that truly reflects your professional standards.</p>
+
+            <div class="suite-benefits">
+              <div class="suite-benefit">
+                <div class="suite-benefit__icon">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M3 12L12 3L21 12V21H15V15H9V21H3V12Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+                </div>
+                <div>
+                  <h5>Prime Las Vegas Location</h5>
+                  <p>High-traffic location with built-in visibility and foot traffic</p>
+                </div>
+              </div>
+              <div class="suite-benefit">
+                <div class="suite-benefit__icon">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+                </div>
+                <div>
+                  <h5>Luxury Environment</h5>
+                  <p>Impress clients with a premium, professional atmosphere</p>
+                </div>
+              </div>
+              <div class="suite-benefit">
+                <div class="suite-benefit__icon">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M17 21V19C17 16.79 15.21 15 13 15H5C2.79 15 1 16.79 1 19V21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="1.5"/><path d="M23 21V19C23 17.13 21.86 15.52 20.27 14.93" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M16 3.13C17.59 3.72 18.73 5.33 18.73 7.2C18.73 9.07 17.59 10.68 16 11.27" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                </div>
+                <div>
+                  <h5>Professional Community</h5>
+                  <p>Join a thriving network of talented beauty professionals</p>
+                </div>
+              </div>
+              <div class="suite-benefit">
+                <div class="suite-benefit__icon">
+                  <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M16 2V6M8 2V6M3 10H21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                </div>
+                <div>
+                  <h5>Flexible Lease Terms</h5>
+                  <p>Options designed to fit every stage of your business journey</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="suite-actions">
+              <a href="#contact" class="btn btn--gold">Schedule A Tour</a>
+              <a href="#contact" class="btn btn--outline">Get More Info</a>
+            </div>
+
+            <p class="suite-ideal">
+              <strong>Ideal for:</strong> Aestheticians &middot; Lash Artists &middot; Massage Therapists &middot; PMU Artists &middot; Brow Artists &middot; Nail Technicians
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SPECIALS ==================== -->
+    <section class="section section--ivory" id="specials">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Exclusive Offers</span>
+          <h2 class="section-title">Current <em>Specials</em></h2>
+          <p class="section-sub">Begin your transformation with these carefully curated offers for new and returning clients of Dose of Beauty.</p>
+        </div>
+        <div class="specials-grid">
+          <div class="special-card special-card--highlight reveal">
+            <div class="special-card__badge-top">Most Popular</div>
+            <div class="special-card__gem">✦</div>
+            <h3 class="special-card__title">New Client Welcome Package</h3>
+            <p class="special-card__desc">Your first step into the Dose of Beauty experience. Includes a full skin consultation, complimentary analysis, and 20% off your first treatment of choice.</p>
+            <div class="special-card__offer">
+              <span class="special-card__pct">20% OFF</span>
+              <span class="special-card__detail">Your First Treatment</span>
+            </div>
+            <a href="#contact" class="btn btn--gold btn--full">Claim This Offer</a>
+          </div>
+          <div class="special-card reveal">
+            <div class="special-card__gem">◈</div>
+            <h3 class="special-card__title">Facial Series Package</h3>
+            <p class="special-card__desc">Maximum results through a series of 4 customized facial treatments. Includes a complimentary consultation and personalized home care plan.</p>
+            <div class="special-card__offer">
+              <span class="special-card__pct">Series of 4</span>
+              <span class="special-card__detail">Save 25% vs. Individual</span>
+            </div>
+            <a href="#contact" class="btn btn--outline btn--full">Book Package</a>
+          </div>
+          <div class="special-card reveal">
+            <div class="special-card__gem">❋</div>
+            <h3 class="special-card__title">Seasonal Glow Special</h3>
+            <p class="special-card__desc">The ultimate skin refresh for any season. Combines a signature HydraFacial with LED therapy and a custom take-home glow serum.</p>
+            <div class="special-card__offer">
+              <span class="special-card__pct">Bundle Deal</span>
+              <span class="special-card__detail">Limited Availability</span>
+            </div>
+            <a href="#contact" class="btn btn--outline btn--full">Inquire Now</a>
+          </div>
+        </div>
+        <p class="specials-note reveal">Offers subject to availability. Cannot be combined with other promotions. Contact us for complete details.</p>
+      </div>
+    </section>
+
+    <!-- ==================== TESTIMONIALS ==================== -->
+    <section class="section section--dark" id="testimonials">
+      <div class="container">
+        <div class="section-header section-header--light reveal">
+          <span class="section-label section-label--gold">Client Stories</span>
+          <h2 class="section-title section-title--light">Words From Our <em>Clients</em></h2>
+        </div>
+        <div class="testimonials-grid">
+          <div class="testimonial reveal">
+            <div class="testimonial__stars">★★★★★</div>
+            <blockquote class="testimonial__quote">
+              "Amazing experience at Dose of Beauty Med Spa! Professional staff, excellent customer service, and incredible results. Clean, welcoming environment. Highly recommend. Thanks Ambar for everything!"
+            </blockquote>
+            <div class="testimonial__author">
+              <div class="testimonial__avatar">C</div>
+              <div class="testimonial__info">
+                <strong>Carlos R.</strong>
+                <span>Las Vegas, NV · Verified Yelp Review</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial testimonial--feature reveal">
+            <div class="testimonial__stars">★★★★★</div>
+            <blockquote class="testimonial__quote">
+              "This place is absolutely beautiful — you can tell so much love was put into the decor. When you walk in it feels so inviting. The owner Ambar is a sweetheart! She is so caring and just wants the best for her clients. If you want to go somewhere that truly cares about you, come to Dose of Beauty. You will not be disappointed."
+            </blockquote>
+            <div class="testimonial__author">
+              <div class="testimonial__avatar">S</div>
+              <div class="testimonial__info">
+                <strong>Shyann S.</strong>
+                <span>Henderson, NV · Verified Yelp Review</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial reveal">
+            <div class="testimonial__stars">★★★★★</div>
+            <blockquote class="testimonial__quote">
+              "I absolutely love Ambar and her services!! She's so knowledgeable and makes you feel comfortable from the moment you walk in. If you're thinking about booking — just do it! You will not regret it."
+            </blockquote>
+            <div class="testimonial__author">
+              <div class="testimonial__avatar">J</div>
+              <div class="testimonial__info">
+                <strong>Jennifer C.</strong>
+                <span>Las Vegas, NV · Verified Yelp Review</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonials-cta reveal">
+          <a href="#contact" class="btn btn--gold">Begin Your Transformation</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT ==================== -->
+    <section class="section section--white" id="about">
+      <div class="container">
+        <div class="about-layout">
+          <div class="about-visual reveal">
+            <div class="about-img-frame">
+              <img src="assets/team/owner.jpg" alt="Founder of Dose of Beauty Med Spa" class="about-img"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+              <div class="img-placeholder">
+                <div class="img-placeholder__inner">
+                  <svg class="img-placeholder__icon" viewBox="0 0 64 64" fill="none">
+                    <path d="M32 10C23 10 16 17 16 26C16 35 23 42 32 42C41 42 48 35 48 26C48 17 41 10 32 10Z" stroke="currentColor" stroke-width="2" opacity="0.4"/>
+                    <path d="M8 58C8 50 19 44 32 44C45 44 56 50 56 58" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.4"/>
+                  </svg>
+                  <span class="img-placeholder__hint">Owner photo</span>
+                </div>
+              </div>
+            </div>
+            <div class="about-badge">
+              <span class="about-badge__num">5+</span>
+              <span class="about-badge__text">Years of Excellence</span>
+            </div>
+          </div>
+
+          <div class="about-content reveal">
+            <span class="section-label">Our Story</span>
+            <h2 class="section-title">Luxury Beauty,<br><em>Expert Hands</em></h2>
+            <p class="about-intro">Dose of Beauty Med Spa was built with purpose — a space where every client feels seen, cared for, and genuinely transformed.</p>
+            <p class="section-text">Founded by Ambar and located at 4472 S Eastern Ave in Las Vegas, Dose of Beauty is a boutique med spa offering advanced facial treatments, laser services, lash artistry, permanent makeup, and suite rentals for beauty professionals.</p>
+            <p class="section-text">Clients describe the space as beautifully designed — "you can tell a lot of love was put into everything." Ambar and her team bring that same intention to every treatment, ensuring a luxurious experience and results you'll actually see.</p>
+            <div class="about-values">
+              <div class="about-value">
+                <span class="about-value__gem">✦</span>
+                <span>Advanced facials, lasers & skin treatments</span>
+              </div>
+              <div class="about-value">
+                <span class="about-value__gem">✦</span>
+                <span>Personalized care — never a one-size-fits-all approach</span>
+              </div>
+              <div class="about-value">
+                <span class="about-value__gem">✦</span>
+                <span>A beautiful, inviting space built with love</span>
+              </div>
+            </div>
+            <a href="#contact" class="btn btn--gold">Book a Consultation</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section class="section section--ivory" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label">Get In Touch</span>
+          <h2 class="section-title">Begin Your <em>Transformation</em></h2>
+          <p class="section-sub">Ready to experience the Dose of Beauty difference? Book your consultation or reach out with any questions — we'd love to hear from you.</p>
+        </div>
+        <div class="contact-layout">
+          <div class="contact-form-wrap reveal">
+            <form class="contact-form" id="contactForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="firstName">First Name</label>
+                  <input type="text" id="firstName" name="firstName" placeholder="Your first name" required>
+                </div>
+                <div class="form-group">
+                  <label for="lastName">Last Name</label>
+                  <input type="text" id="lastName" name="lastName" placeholder="Your last name" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="your@email.com" required>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="(702) 307-8080">
+              </div>
+              <div class="form-group">
+                <label for="service">Service of Interest</label>
+                <select id="service" name="service">
+                  <option value="">Select a service...</option>
+                  <option value="facial">Facial Treatments</option>
+                  <option value="laser">Laser Treatments</option>
+                  <option value="body">Body Sculpting</option>
+                  <option value="tightening">Skin Tightening</option>
+                  <option value="pmu">Permanent Makeup</option>
+                  <option value="lash">Lash Services</option>
+                  <option value="medical">Medical Aesthetics</option>
+                  <option value="suite">Suite Rentals</option>
+                  <option value="other">Other / General Inquiry</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" placeholder="Tell us about your skin goals or any questions you have..."></textarea>
+              </div>
+              <button type="submit" class="btn btn--gold btn--full btn--lg">Book My Consultation</button>
+              <div class="form-success" id="formSuccess" aria-live="polite">
+                <span>✦</span>
+                <p>Thank you! We'll be in touch within 24 hours to confirm your consultation.</p>
+              </div>
+            </form>
+          </div>
+
+          <div class="contact-info reveal">
+            <div class="contact-block">
+              <h3>Visit Us</h3>
+              <div class="contact-item">
+                <div class="contact-item__icon">
+                  <svg viewBox="0 0 24 24" fill="none" width="18" height="18"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z" stroke="currentColor" stroke-width="1.5"/></svg>
+                </div>
+                <div>
+                  <strong>Address</strong>
+                  <span>4472 S Eastern Ave, Las Vegas, NV 89119</span>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-item__icon">
+                  <svg viewBox="0 0 24 24" fill="none" width="18" height="18"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" stroke="currentColor" stroke-width="1.5"/></svg>
+                </div>
+                <div>
+                  <strong>Phone</strong>
+                  <span>(702) 307-8080</span>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-item__icon">
+                  <svg viewBox="0 0 24 24" fill="none" width="18" height="18"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" stroke="currentColor" stroke-width="1.5"/></svg>
+                </div>
+                <div>
+                  <strong>Email</strong>
+                  <span>hello@doseofbeautymedspa.com</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-block">
+              <h3>Hours of Operation</h3>
+              <div class="hours">
+                <div class="hours__item">
+                  <span>Monday – Thursday</span>
+                  <span>7:00 AM – 7:00 PM</span>
+                </div>
+                <div class="hours__item">
+                  <span>Friday</span>
+                  <span>7:00 AM – 4:00 PM</span>
+                </div>
+                <div class="hours__item">
+                  <span>Saturday</span>
+                  <span>7:00 AM – 12:00 PM</span>
+                </div>
+                <div class="hours__item hours__item--muted">
+                  <span>Sunday</span>
+                  <span>Closed</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-ctas">
+              <a href="tel:+17023078080" class="btn btn--outline btn--full">Call Now</a>
+              <a href="https://www.instagram.com/doseofbeautymedspa/" target="_blank" rel="noopener" class="instagram-link">
+                <svg viewBox="0 0 24 24" fill="none" width="18" height="18">
+                  <rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5"/>
+                  <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5"/>
+                  <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/>
+                </svg>
+                <span>@doseofbeautymedspa</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="footer__main">
+      <div class="container">
+        <div class="footer__grid">
+          <div class="footer__brand">
+            <div class="footer__logo">
+              <img src="assets/logo/Doseofbeauty-logo.jpeg" alt="Dose of Beauty Med Spa" class="footer__logo-img"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+              <div class="footer__logo-text">
+                <span>Dose of Beauty</span>
+                <span>Med Spa</span>
+              </div>
+            </div>
+            <p class="footer__tagline">Luxury aesthetic treatments designed around you. Las Vegas's premier destination for advanced, personalized beauty care.</p>
+            <div class="footer__social">
+              <a href="https://www.instagram.com/doseofbeautymedspa/" target="_blank" rel="noopener" class="footer__social-link" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" fill="none" width="18" height="18">
+                  <rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5"/>
+                  <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5"/>
+                  <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer__col">
+            <h5 class="footer__col-title">Navigation</h5>
+            <ul class="footer__links">
+              <li><a href="#hero">Home</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#results">Results</a></li>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#suite-rentals">Suite Rentals</a></li>
+              <li><a href="#specials">Specials</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <h5 class="footer__col-title">Treatments</h5>
+            <ul class="footer__links">
+              <li><a href="#services">Facial Treatments</a></li>
+              <li><a href="#services">Laser Treatments</a></li>
+              <li><a href="#services">Body Sculpting</a></li>
+              <li><a href="#services">Skin Tightening</a></li>
+              <li><a href="#services">Permanent Makeup</a></li>
+              <li><a href="#services">Lash Services</a></li>
+              <li><a href="#suite-rentals">Suite Rentals</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <h5 class="footer__col-title">Hours</h5>
+            <div class="footer__hours">
+              <div class="footer__hours-item">
+                <span>Mon – Thu</span>
+                <span>7AM – 7PM</span>
+              </div>
+              <div class="footer__hours-item">
+                <span>Friday</span>
+                <span>7AM – 4PM</span>
+              </div>
+              <div class="footer__hours-item">
+                <span>Saturday</span>
+                <span>7AM – 12PM</span>
+              </div>
+              <div class="footer__hours-item footer__hours-item--dim">
+                <span>Sunday</span>
+                <span>Closed</span>
+              </div>
+            </div>
+            <a href="#contact" class="btn btn--gold btn--sm footer__book-btn">Book Consultation</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <p>&copy; 2024 Dose of Beauty Med Spa. All rights reserved.</p>
+        <p>Website concept by <a href="#" class="footer__agency">Digital Rush Studios</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
